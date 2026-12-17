@@ -241,4 +241,52 @@ footer a {
 
 footer a:hover {
     text-decoration: underline;
+}/* Адаптивність для планшетів */
+
+@media (max-width: 1024px) {
+
+    header {
+        padding: 30px 5%;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    nav {
+        gap: 25px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .main-photo {
+        width: 90%;
+    }
+
+    .article {
+        width: 85%;
+    }
+
+    .posts {
+        width: 85%;
+        gap: 40px 25px;
+    }
+
+    .post h2 {
+        font-size: 23px;
+    }
+
+    .slider-section {
+        width: 85%;
+    }
+
+    .slide img {
+        height: 300px;
+    }
+
+    footer {
+        padding: 30px 5%;
+    }
 }
