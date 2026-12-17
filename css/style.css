@@ -289,4 +289,84 @@ footer a:hover {
     footer {
         padding: 30px 5%;
     }
+}/* Адаптивність для телефонів */
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .main-photo {
+        width: 95%;
+        margin: 20px auto 40px;
+    }
+
+    .article {
+        width: 90%;
+        margin-bottom: 60px;
+    }
+
+    .article h2 {
+        font-size: 24px;
+    }
+
+    .posts {
+        width: 90%;
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .post h2 {
+        font-size: 23px;
+    }
+
+    .slider-section {
+        width: 90%;
+    }
+
+    .slide img {
+        height: 220px;
+    }
+
+    .newsletter {
+        padding: 50px 15px;
+    }
+
+    .newsletter h2 {
+        font-size: 23px;
+    }
+
+    .newsletter form {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .footer-links,
+    .footer-social {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
 }
