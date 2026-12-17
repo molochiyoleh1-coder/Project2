@@ -95,3 +95,66 @@ nav a:hover {
     font-size: 15px;
     line-height: 1.7;
 }
+
+.slider-section {
+    width: 70%;
+    margin: 80px auto;
+    text-align: center;
+}
+
+.slider-section h2 {
+    font-size: 28px;
+    font-weight: normal;
+    margin-bottom: 30px;
+}
+
+.slider {
+    overflow: hidden;
+}
+
+.slider input {
+    display: none;
+}
+
+.slides {
+    display: flex;
+    width: 100%;
+    transition: transform 0.5s ease;
+}
+
+.slide {
+    flex: 0 0 100%;
+}
+
+.slide img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.slider:has(#slide1:checked) .slides {
+    transform: translateX(0);
+}
+
+.slider:has(#slide2:checked) .slides {
+    transform: translateX(-100%);
+}
+
+.slider:has(#slide3:checked) .slides {
+    transform: translateX(-200%);
+}
+
+.slider-controls {
+    margin-top: 20px;
+}
+
+.slider-controls label {
+    cursor: pointer;
+    font-size: 25px;
+    color: #aaa;
+    margin: 0 10px;
+}
+
+.slider-controls label:hover {
+    color: black;
+}
