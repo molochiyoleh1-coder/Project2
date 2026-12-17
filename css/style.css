@@ -4,3 +4,32 @@ body {
     font-family: Georgia, serif;
     color: #555;
 }
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 8%;
+}
+
+header h1 {
+    font-family: Arial, sans-serif;
+    font-size: 28px;
+    font-weight: normal;
+    letter-spacing: 6px;
+    color: black;
+}
+
+nav {
+    display: flex;
+    gap: 60px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #777;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: black;
+}
